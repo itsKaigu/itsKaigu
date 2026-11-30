@@ -1,5 +1,5 @@
 # Hi! I'm Kaigu🎀 
-### Full-Stack Developer | Mobile & Web development Enthusiast  
+### Full-Stack Developer | UI/UX Designer  
 
 
 ### 📌 Projects  
