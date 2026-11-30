@@ -3,7 +3,8 @@
 
 
 ### 📌 Projects  
-- **[GlycoSnap](https://github.com/kaigu11)** 🍽️ - AI-powered food recognition app  
+- **[GlycoSnap](https://github.com/kaigu11)** 🍽️ - AI-powered food recognition app
+- **[My Portfolio Website](https://github.com/itsKaigu/PortfolioKaigu)**   
 - **More projects coming soon...**    
 
 
